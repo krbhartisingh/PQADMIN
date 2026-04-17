@@ -1,0 +1,17 @@
+// Export all models from a single file
+export { default as User } from './User.js';
+export { default as Category } from './Category.js';
+export { default as Quiz } from './Quiz.js';
+export { default as Question } from './Question.js';
+export { default as QuizAttempt } from './QuizAttempt.js';
+export { default as Wallet } from './Wallet.js';
+export { default as Transaction } from './Transaction.js';
+export { default as SubscriptionPlan } from './SubscriptionPlan.js';
+export { default as Otp } from './Otp.js';
+export { default as Blog } from './Blog.js';
+export { default as BlogCategory } from './BlogCategory.js';
+export { default as AppConfig } from './AppConfig.js';
+export { default as DeletedAccount } from './DeletedAccount.js';
+export { default as QuizUsage } from './QuizUsage.js';
+export { default as UserDevice } from './UserDevice.js';
+export { default as Notification } from './Notification.js'; 
